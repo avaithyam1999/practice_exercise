@@ -12,7 +12,7 @@ public class exercise_variables {
         int zipCode = 30331;
 
 
-        System.out.println("VIN:" + vin);;
+        System.out.println("VIN:" + vin);
         System.out.println("Make and Model: " + makeModel);
         System.out.println("color: " + color);
         System.out.println("Has towing: " + towing);
